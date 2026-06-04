@@ -51,4 +51,4 @@ java TicketReservationAWT
 
 ## Author
 
-PRATHISH S N
+PRATHISH S
